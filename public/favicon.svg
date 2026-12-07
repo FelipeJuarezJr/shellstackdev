@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#f48525" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#181411" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#181411" stroke="#393028" stroke-width="3" />
+  <rect x="3.5" y="3.5" width="57" height="57" rx="12.5" fill="url(#glow)" />
+  <!-- Crisp terminal prompt (>_) in brand primary #f48525 -->
+  <path d="M16 21 L29 32 L16 43" fill="none" stroke="#f48525" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="33" y1="43" x2="48" y2="43" stroke="#f48525" stroke-width="5.5" stroke-linecap="round" />
+</svg>
