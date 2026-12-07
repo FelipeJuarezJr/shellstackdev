@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>ShellStackDev - Full-stack Software Development</title>
+    <title>ShellStackDev - End-to-End Digital &amp; Spatial Development</title>
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
@@ -20,13 +20,18 @@
     <header class="sticky top-0 z-50 w-full border-b border-border-dark bg-[#181411]/90 backdrop-blur-md">
         <div class="px-4 md:px-10 py-3 mx-auto max-w-[1280px]">
             <div class="flex items-center justify-between">
-                <div class="flex items-center gap-3 text-white">
-                    <div class="flex items-center justify-center size-10 rounded-lg bg-primary/10 text-primary">
+                <a href="#hero" class="flex items-center gap-3 text-white group">
+                    <div
+                        class="flex items-center justify-center size-10 rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-[#181411] transition-colors">
                         <span class="material-symbols-outlined text-3xl">terminal</span>
                     </div>
-                    <h2 class="text-white text-xl font-display font-bold leading-tight tracking-tight">ShellStackDev
-                    </h2>
-                </div>
+                    <div class="flex flex-col">
+                        <span
+                            class="text-white text-xl font-display font-bold leading-tight tracking-tight">ShellStackDev</span>
+                        <span class="text-[10px] font-display uppercase tracking-[0.2em] text-gray-400">Shell &middot;
+                            Stack &middot; Dev</span>
+                    </div>
+                </a>
                 <nav class="hidden md:flex items-center gap-8">
                     <a class="text-gray-300 hover:text-primary transition-colors text-sm font-medium font-display"
                         href="#services">Services</a>
@@ -40,78 +45,113 @@
                         class="flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-primary-dark transition-colors text-[#181411] text-sm font-bold leading-normal tracking-wide font-display shadow-[0_0_15px_rgba(244,133,37,0.3)]">
                         <span class="truncate">Get a Quote</span>
                     </a>
-                    <button class="md:hidden text-white">
-                        <!--                    Future hamburger Menu                              -->
-                        <!--                    <span class="material-symbols-outlined">menu</span>-->
-                    </button>
                 </div>
             </div>
         </div>
     </header>
+
     <main class="flex-grow flex flex-col">
-        <section class="relative w-full flex flex-col items-center justify-center py-20 md:py-32 px-4 overflow-hidden">
+        <!-- Hero Section -->
+        <section id="hero"
+            class="relative w-full flex flex-col items-center justify-center py-20 md:py-32 px-4 overflow-hidden">
             <div class="absolute inset-0 z-0 bg-grid-pattern opacity-[0.07] pointer-events-none code-bg"></div>
             <div
                 class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[100px] pointer-events-none">
             </div>
             <div class="relative z-10 max-w-4xl w-full text-center flex flex-col items-center gap-8">
                 <div
-                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-dark border border-border-dark text-xs text-primary font-medium mb-2">
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-dark border border-border-dark text-xs text-primary font-medium">
                     <span class="relative flex h-2 w-2">
                         <span
                             class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                         <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                     </span>
-                    Available for new projects
+                    Available for 2026 digital &amp; spatial projects
                 </div>
-                <div class="flex flex-col gap-4">
+
+                <div class="flex flex-col gap-5">
                     <h1
-                        class="text-white font-display text-5xl md:text-7xl font-black leading-[1.1] tracking-tighter glow-text">
-                        Build Better <br /><span
-                            class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-200">Software
-                            Faster</span>
+                        class="text-white font-display text-4xl sm:text-5xl md:text-7xl font-black leading-[1.08] tracking-tighter glow-text">
+                        End-to-End <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-200">Digital
+                            &amp; Spatial</span> Development.
                     </h1>
-                    <p class="text-gray-400 text-lg md:text-xl font-normal leading-relaxed max-w-2xl mx-auto">
-                        Full-stack software development, custom web and mobile applications designed for scalability and
-                        performance.
+                    <p class="text-gray-400 text-lg md:text-xl font-normal leading-relaxed max-w-3xl mx-auto">
+                        From full-stack cloud applications and AI automation to precision 2D/3D CAD drafting, BIM
+                        modeling, and residential spatial planning.
                     </p>
                 </div>
-                <div class="flex flex-wrap gap-4 justify-center mt-4">
-                    <a href="#portfolio" class="inline-block w-full sm:w-auto">
-                        <button
-                            class="flex min-w-[140px] w-full cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary hover:bg-primary-dark transition-all text-[#181411] text-base font-bold font-display shadow-lg hover:shadow-primary/20 hover:-translate-y-0.5">
-                            View Projects
-                        </button>
+
+                <!-- Three Pillars: SHELL / STACK / DEV -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full max-w-3xl">
+                    <div
+                        class="flex items-center justify-center sm:justify-start gap-3 px-4 py-3 rounded-xl bg-surface-dark/80 border border-border-dark text-left">
+                        <span class="material-symbols-outlined text-primary text-2xl">cloud_done</span>
+                        <div>
+                            <div class="text-primary font-display text-xs font-bold tracking-widest uppercase">SHELL
+                            </div>
+                            <div class="text-white text-sm font-medium">Cloud &amp; AI</div>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center justify-center sm:justify-start gap-3 px-4 py-3 rounded-xl bg-surface-dark/80 border border-border-dark text-left">
+                        <span class="material-symbols-outlined text-primary text-2xl">layers</span>
+                        <div>
+                            <div class="text-primary font-display text-xs font-bold tracking-widest uppercase">STACK
+                            </div>
+                            <div class="text-white text-sm font-medium">Full-Stack Apps</div>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center justify-center sm:justify-start gap-3 px-4 py-3 rounded-xl bg-surface-dark/80 border border-border-dark text-left">
+                        <span class="material-symbols-outlined text-primary text-2xl">architecture</span>
+                        <div>
+                            <div class="text-primary font-display text-xs font-bold tracking-widest uppercase">DEV</div>
+                            <div class="text-white text-sm font-medium">CAD &amp; BIM</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4 justify-center mt-2">
+                    <a href="#portfolio"
+                        class="flex min-w-[160px] w-full sm:w-auto cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary hover:bg-primary-dark transition-all text-[#181411] text-base font-bold font-display shadow-lg hover:shadow-primary/20 hover:-translate-y-0.5">
+                        View Projects
                     </a>
                     <a href="#contact"
-                        class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-surface-dark border border-border-dark hover:border-primary/50 text-white transition-all text-base font-bold font-display hover:-translate-y-0.5">
+                        class="flex min-w-[160px] w-full sm:w-auto cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-surface-dark border border-border-dark hover:border-primary/50 text-white transition-all text-base font-bold font-display hover:-translate-y-0.5">
                         Contact Us
                     </a>
                 </div>
+
                 <div
-                    class="mt-12 w-full max-w-2xl bg-[#0f0c0a] rounded-xl border border-border-dark p-4 md:p-6 shadow-2xl relative group overflow-hidden hidden md:block">
+                    class="mt-8 w-full max-w-2xl bg-[#0f0c0a] rounded-xl border border-border-dark p-4 md:p-6 shadow-2xl relative group overflow-hidden hidden md:block">
                     <div class="flex gap-2 mb-4">
                         <div class="w-3 h-3 rounded-full bg-red-500"></div>
                         <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
                         <div class="w-3 h-3 rounded-full bg-green-500"></div>
                     </div>
-                    <div class="font-mono text-sm text-left overflow-hidden">
+                    <div class="font-mono text-sm text-left overflow-hidden space-y-1">
                         <div class="flex"><span class="text-purple-400 mr-2">const</span> <span
-                                class="text-blue-400">shellStack</span> <span class="text-white mx-2">=</span> <span
+                                class="text-blue-400">shellStackDev</span> <span class="text-white mx-2">=</span> <span
                                 class="text-yellow-300">{</span></div>
-                        <div class="flex pl-4"><span class="text-gray-300">expertise:</span> <span
-                                class="text-green-400">['React', 'Node.js', 'Python', 'AWS']</span><span
+                        <div class="flex pl-4"><span class="text-gray-300 mr-2">shell:</span> <span
+                                class="text-green-400">['Cloud Infra', 'AI Automation', 'Firebase', 'Azure']</span><span
                                 class="text-white">,</span></div>
-                        <div class="flex pl-4"><span class="text-gray-300">mission:</span> <span
-                                class="text-orange-400">'Scalable Solutions'</span><span class="text-white">,</span>
-                        </div>
-                        <div class="flex pl-4"><span class="text-gray-300">status:</span> <span
-                                class="text-blue-300">'Ready to Deploy'</span></div>
+                        <div class="flex pl-4"><span class="text-gray-300 mr-2">stack:</span> <span
+                                class="text-orange-400">['Flutter/Dart', 'React', 'Stripe SaaS', 'Tailwind']</span><span
+                                class="text-white">,</span></div>
+                        <div class="flex pl-4"><span class="text-gray-300 mr-2">dev:</span> <span
+                                class="text-cyan-300">['AutoCAD 2026', 'BIM / IFC', '2D Blueprints', '3D
+                                Walkthroughs']</span><span class="text-white">,</span></div>
+                        <div class="flex pl-4"><span class="text-gray-300 mr-2">status:</span> <span
+                                class="text-blue-300">'Ready to Build &amp; Deploy'</span></div>
                         <div class="flex"><span class="text-yellow-300">}</span><span class="text-white">;</span></div>
                     </div>
                 </div>
             </div>
         </section>
+
+        <!-- Services Grid -->
         <section id="services" class="py-20 px-4 md:px-10 bg-[#14110e]">
             <div class="max-w-[1280px] mx-auto">
                 <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12">
@@ -119,127 +159,611 @@
                         <h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-2 font-display">Our
                             Expertise</h2>
                         <h3 class="text-white text-3xl md:text-4xl font-bold font-display leading-tight">Comprehensive
-                            development solutions for modern businesses.</h3>
+                            digital &amp; spatial development for modern teams.</h3>
                     </div>
                     <a class="text-white hover:text-primary flex items-center gap-2 font-medium group transition-colors"
-                        href="#">
-                        View all services
+                        href="#contact">
+                        Request a consultation
                         <span
                             class="material-symbols-outlined group-hover:translate-x-1 transition-transform text-primary">arrow_forward</span>
                     </a>
                 </div>
+
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- 1. Full-Stack Web -->
                     <div
                         class="group relative flex flex-col gap-4 rounded-xl border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:bg-[#2c251f] hover:-translate-y-1 shadow-lg">
-                        <div
-                            class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
-                            <span class="material-symbols-outlined text-3xl">brush</span>
+                        <div class="flex items-center justify-between">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                                <span class="material-symbols-outlined text-3xl">code</span>
+                            </div>
+                            <span
+                                class="text-[11px] font-display font-bold uppercase tracking-widest text-primary/80">Stack</span>
                         </div>
                         <div class="flex flex-col gap-2">
-                            <h4 class="text-white text-lg font-bold font-display">UI/UX Design</h4>
-                            <p class="text-[#baaa9c] text-sm leading-relaxed">Crafting intuitive user interfaces and
-                                delightful user experiences tailored to your brand.</p>
+                            <h4 class="text-white text-lg font-bold font-display">Full-Stack Web</h4>
+                            <p class="text-[#baaa9c] text-sm leading-relaxed">Responsive web applications, commercial
+                                lead-generation sites, and custom quote workflows built for speed, SEO, and
+                                scalability.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5 mt-auto pt-3 border-t border-border-dark/70">
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">React</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Tailwind
+                                CSS</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Cloudflare</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Firebase</span>
                         </div>
                     </div>
+
+                    <!-- 2. Mobile / SaaS -->
                     <div
                         class="group relative flex flex-col gap-4 rounded-xl border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:bg-[#2c251f] hover:-translate-y-1 shadow-lg">
-                        <div
-                            class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
-                            <span class="material-symbols-outlined text-3xl">code</span>
+                        <div class="flex items-center justify-between">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                                <span class="material-symbols-outlined text-3xl">smartphone</span>
+                            </div>
+                            <span
+                                class="text-[11px] font-display font-bold uppercase tracking-widest text-primary/80">Stack</span>
                         </div>
                         <div class="flex flex-col gap-2">
-                            <h4 class="text-white text-lg font-bold font-display">Full-Stack Dev</h4>
-                            <p class="text-[#baaa9c] text-sm leading-relaxed">End-to-end web solutions using modern
-                                frameworks like React, Next.js, and Node.</p>
+                            <h4 class="text-white text-lg font-bold font-display">Mobile &amp; SaaS</h4>
+                            <p class="text-[#baaa9c] text-sm leading-relaxed">Cross-platform iOS, Android, and cloud
+                                SaaS ecosystems featuring Stripe Embedded Checkout, real-time sync, and community tools.
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5 mt-auto pt-3 border-t border-border-dark/70">
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Flutter
+                                / Dart</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Stripe</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Firestore</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Azure
+                                PWA</span>
                         </div>
                     </div>
+
+                    <!-- 3. AI Automation -->
                     <div
                         class="group relative flex flex-col gap-4 rounded-xl border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:bg-[#2c251f] hover:-translate-y-1 shadow-lg">
-                        <div
-                            class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
-                            <span class="material-symbols-outlined text-3xl">smartphone</span>
+                        <div class="flex items-center justify-between">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                                <span class="material-symbols-outlined text-3xl">auto_awesome</span>
+                            </div>
+                            <span
+                                class="text-[11px] font-display font-bold uppercase tracking-widest text-primary/80">Shell</span>
                         </div>
                         <div class="flex flex-col gap-2">
-                            <h4 class="text-white text-lg font-bold font-display">Mobile Apps</h4>
-                            <p class="text-[#baaa9c] text-sm leading-relaxed">High-performance native and cross-platform
-                                applications for iOS and Android.</p>
+                            <h4 class="text-white text-lg font-bold font-display">AI Automation</h4>
+                            <p class="text-[#baaa9c] text-sm leading-relaxed">Serverless cloud architecture, custom
+                                API pipelines, and AI-powered workflow automation engineered for reliable production
+                                scale.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5 mt-auto pt-3 border-t border-border-dark/70">
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">AI
+                                Agents</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Cloud
+                                APIs</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Node.js</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-gray-300">Serverless</span>
                         </div>
                     </div>
+
+                    <!-- 4. CAD, BIM & Spatial Development -->
                     <div
                         class="group relative flex flex-col gap-4 rounded-xl border border-border-dark bg-surface-dark p-6 transition-all hover:border-primary/50 hover:bg-[#2c251f] hover:-translate-y-1 shadow-lg">
-                        <div
-                            class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
-                            <span class="material-symbols-outlined text-3xl">dns</span>
+                        <div class="flex items-center justify-between">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                                <span class="material-symbols-outlined text-3xl">architecture</span>
+                            </div>
+                            <span
+                                class="text-[11px] font-display font-bold uppercase tracking-widest text-primary/80">Dev</span>
                         </div>
                         <div class="flex flex-col gap-2">
-                            <h4 class="text-white text-lg font-bold font-display">Backend Services</h4>
-                            <p class="text-[#baaa9c] text-sm leading-relaxed">Robust API development, database
-                                architecture, and cloud infrastructure management.</p>
+                            <h4 class="text-white text-lg font-bold font-display">CAD, BIM &amp; Spatial Development
+                            </h4>
+                            <p class="text-[#baaa9c] text-sm leading-relaxed">Precision 2D blueprints, architectural
+                                floor plans, CAD drafting, BIM modeling, and interactive 3D spatial development built in
+                                AutoCAD, Revit, BIMCraft, and Sweet Home 3D.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5 mt-auto pt-3 border-t border-border-dark/70">
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-primary">AutoCAD
+                                2026</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-primary">BIM
+                                / IFC</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-primary">2D
+                                Blueprints</span>
+                            <span
+                                class="px-2 py-0.5 bg-[#181411] rounded border border-border-dark text-[11px] font-medium text-primary">3D
+                                Walkthroughs</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
+
+        <!-- Technology Strip -->
         <section class="py-16 border-y border-border-dark bg-[#181411]">
             <div class="max-w-[1280px] mx-auto px-4 md:px-10 text-center">
-                <h3 class="text-white text-xl font-bold font-display mb-10 opacity-80">Powering solutions with modern
-                    technologies</h3>
+                <h3 class="text-white text-xl font-bold font-display mb-10 opacity-80">Powering software &amp; spatial
+                    deliverables with modern tools</h3>
                 <div
-                    class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                    class="flex flex-wrap justify-center gap-8 md:gap-14 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
                     <div class="flex flex-col items-center gap-2 group">
                         <span
                             class="material-symbols-outlined text-4xl text-white group-hover:text-[#61DAFB]">javascript</span>
-                        <span class="text-xs text-white">JavaScript</span>
+                        <span class="text-xs text-white">React / JS</span>
                     </div>
                     <div class="flex flex-col items-center gap-2 group">
                         <span
-                            class="material-symbols-outlined text-4xl text-white group-hover:text-[#3178C6]">html</span>
-                        <span class="text-xs text-white">HTML5</span>
-                    </div>
-                    <div class="flex flex-col items-center gap-2 group">
-                        <span
-                            class="material-symbols-outlined text-4xl text-white group-hover:text-[#CD6799]">css</span>
-                        <span class="text-xs text-white">CSS3</span>
+                            class="material-symbols-outlined text-4xl text-white group-hover:text-[#38BDF8]">flutter_dash</span>
+                        <span class="text-xs text-white">Flutter / Dart</span>
                     </div>
                     <div class="flex flex-col items-center gap-2 group">
                         <span
                             class="material-symbols-outlined text-4xl text-white group-hover:text-[#4285F4]">cloud</span>
-                        <span class="text-xs text-white">Cloud</span>
+                        <span class="text-xs text-white">Firebase &amp; Azure</span>
                     </div>
                     <div class="flex flex-col items-center gap-2 group">
                         <span
-                            class="material-symbols-outlined text-4xl text-white group-hover:text-[#FF9900]">database</span>
-                        <span class="text-xs text-white">Database</span>
+                            class="material-symbols-outlined text-4xl text-white group-hover:text-[#FF9900]">auto_awesome</span>
+                        <span class="text-xs text-white">AI Automation</span>
                     </div>
                     <div class="flex flex-col items-center gap-2 group">
                         <span
-                            class="material-symbols-outlined text-4xl text-white group-hover:text-[#00C853]">security</span>
-                        <span class="text-xs text-white">Security</span>
+                            class="material-symbols-outlined text-4xl text-white group-hover:text-primary">architecture</span>
+                        <span class="text-xs text-white">AutoCAD &amp; BIM</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-2 group">
+                        <span
+                            class="material-symbols-outlined text-4xl text-white group-hover:text-[#00C853]">view_in_ar</span>
+                        <span class="text-xs text-white">3D Walkthroughs</span>
                     </div>
                 </div>
             </div>
         </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="relative border-b border-border-dark overflow-hidden bg-[#14110e]">
+            <!-- Portfolio Header & Filter Pills -->
+            <div class="relative py-20 px-4 md:px-10 border-b border-border-dark bg-[#181411]">
+                <div class="absolute inset-0 z-0 bg-grid-pattern opacity-[0.07] pointer-events-none code-bg"></div>
+                <div
+                    class="absolute top-0 right-0 w-[400px] h-[400px] bg-primary/5 rounded-full blur-[100px] pointer-events-none">
+                </div>
+                <div class="relative z-10 max-w-[1280px] mx-auto">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-dark border border-border-dark text-xs text-primary font-medium mb-4">
+                        <span class="material-symbols-outlined text-sm">folder_open</span>
+                        Portfolio &middot; 2026 Deployments
+                    </div>
+                    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+                        <div class="max-w-2xl">
+                            <h2 class="text-white font-display text-4xl md:text-5xl font-bold mb-4 glow-text">Featured
+                                Projects
+                            </h2>
+                            <p class="text-gray-400 text-lg leading-relaxed">
+                                Explore our 2026 work across cloud SaaS ecosystems, East Valley commercial web builds,
+                                and precision residential CAD &amp; BIM spatial drafting.
+                            </p>
+                        </div>
+
+                        <!-- Interactive Category Filter Pills -->
+                        <div id="portfolioFilters" class="flex flex-wrap items-center gap-2.5" role="group"
+                            aria-label="Filter projects by category">
+                            <button type="button" data-filter="All" aria-pressed="true"
+                                class="portfolio-filter-btn cursor-pointer px-4 py-2 rounded-full text-sm font-display font-bold border transition-all bg-primary text-[#181411] border-primary shadow-[0_0_15px_rgba(244,133,37,0.25)]">
+                                All
+                            </button>
+                            <button type="button" data-filter="Full-Stack & SaaS" aria-pressed="false"
+                                class="portfolio-filter-btn cursor-pointer px-4 py-2 rounded-full text-sm font-display font-medium border transition-all bg-surface-dark text-gray-300 border-border-dark hover:border-primary/50 hover:text-white">
+                                Full-Stack &amp; SaaS
+                            </button>
+                            <button type="button" data-filter="CAD & Spatial Dev" aria-pressed="false"
+                                class="portfolio-filter-btn cursor-pointer px-4 py-2 rounded-full text-sm font-display font-medium border transition-all bg-surface-dark text-gray-300 border-border-dark hover:border-primary/50 hover:text-white">
+                                CAD &amp; Spatial Dev
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Case Study Grid -->
+            <div class="py-16 px-4 md:px-10 bg-[#14110e]">
+                <div class="max-w-[1280px] mx-auto">
+                    <div id="portfolioGrid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                        <!-- Case Study 1: Blueprints, Floor Plans, CAD, BIM & Spatial Development -->
+                        <article data-category="CAD & Spatial Dev"
+                            class="portfolio-card group flex flex-col bg-surface-dark/60 rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
+                            <div
+                                class="h-64 bg-[#17191d] relative overflow-hidden flex items-center justify-center group-hover:bg-[#1b1e24] transition-colors border-b border-border-dark p-6">
+                                <!-- Generic CAD / BIM & Spatial Blueprint SVG -->
+                                <svg class="w-full h-full max-w-md" viewBox="0 0 420 210" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg" role="img"
+                                    aria-label="Architectural blueprint floor plan and 3D BIM spatial wireframe schematic">
+                                    <!-- Subtle Blueprint Grid -->
+                                    <defs>
+                                        <pattern id="bpGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                                            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#f48525"
+                                                stroke-opacity="0.08" stroke-width="0.75" />
+                                        </pattern>
+                                    </defs>
+                                    <rect width="420" height="210" rx="8" fill="url(#bpGrid)" />
+
+                                    <!-- 2D Floor Plan Schematic (Left) -->
+                                    <g transform="translate(36, 32)">
+                                        <!-- Axis Grid Bubbles -->
+                                        <circle cx="0" cy="-14" r="7" stroke="#f48525" stroke-opacity="0.6"
+                                            stroke-width="1" />
+                                        <text x="0" y="-11" text-anchor="middle" fill="#f48525" font-size="8"
+                                            font-family="monospace" font-weight="bold">A</text>
+                                        <circle cx="96" cy="-14" r="7" stroke="#f48525" stroke-opacity="0.6"
+                                            stroke-width="1" />
+                                        <text x="96" y="-11" text-anchor="middle" fill="#f48525" font-size="8"
+                                            font-family="monospace" font-weight="bold">B</text>
+                                        <circle cx="186" cy="-14" r="7" stroke="#f48525" stroke-opacity="0.6"
+                                            stroke-width="1" />
+                                        <text x="186" y="-11" text-anchor="middle" fill="#f48525" font-size="8"
+                                            font-family="monospace" font-weight="bold">C</text>
+
+                                        <!-- Outer Structural Walls -->
+                                        <rect x="0" y="0" width="186" height="132" stroke="#f48525" stroke-width="2.2"
+                                            fill="#f48525" fill-opacity="0.04" />
+                                        <rect x="5" y="5" width="176" height="122" stroke="#f48525"
+                                            stroke-opacity="0.35" stroke-width="0.8" />
+
+                                        <!-- Interior Partitions -->
+                                        <line x1="96" y1="5" x2="96" y2="76" stroke="#94a3b8" stroke-width="1.5" />
+                                        <line x1="96" y1="100" x2="96" y2="127" stroke="#94a3b8" stroke-width="1.5" />
+                                        <line x1="5" y1="68" x2="68" y2="68" stroke="#94a3b8" stroke-width="1.5" />
+                                        <line x1="96" y1="68" x2="181" y2="68" stroke="#94a3b8" stroke-width="1.5" />
+
+                                        <!-- Door Swing Arcs -->
+                                        <path d="M 68 68 A 22 22 0 0 1 90 46" stroke="#38bdf8" stroke-opacity="0.8"
+                                            stroke-width="1" stroke-dasharray="3 2" />
+                                        <line x1="68" y1="68" x2="90" y2="68" stroke="#38bdf8" stroke-width="1" />
+                                        <path d="M 96 76 A 20 20 0 0 1 116 96" stroke="#38bdf8" stroke-opacity="0.8"
+                                            stroke-width="1" stroke-dasharray="3 2" />
+
+                                        <!-- Subtle Room Zone Labels -->
+                                        <text x="48" y="40" text-anchor="middle" fill="#e2e8f0" font-size="8"
+                                            font-family="monospace">ZONE 01</text>
+                                        <text x="140" y="40" text-anchor="middle" fill="#e2e8f0" font-size="8"
+                                            font-family="monospace">ZONE 02</text>
+                                        <text x="48" y="102" text-anchor="middle" fill="#94a3b8" font-size="8"
+                                            font-family="monospace">FLOOR PLAN</text>
+                                        <text x="140" y="102" text-anchor="middle" fill="#94a3b8" font-size="8"
+                                            font-family="monospace">2D CAD</text>
+                                    </g>
+
+                                    <!-- Isometric 3D BIM / Spatial Massing Wireframe (Right) -->
+                                    <g transform="translate(262, 42)">
+                                        <!-- Base Footprint -->
+                                        <polygon points="58,18 112,48 58,78 4,48" fill="#38bdf8" fill-opacity="0.06"
+                                            stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.5" />
+                                        <!-- Lower Floor Volume -->
+                                        <polygon points="4,48 58,78 58,114 4,84" fill="#f48525" fill-opacity="0.05"
+                                            stroke="#f48525" stroke-opacity="0.75" stroke-width="1.5" />
+                                        <polygon points="112,48 58,78 58,114 112,84" fill="#f48525" fill-opacity="0.09"
+                                            stroke="#f48525" stroke-opacity="0.75" stroke-width="1.5" />
+                                        <!-- Upper Spatial Wireframe -->
+                                        <polygon points="58,0 112,30 58,60 4,30" fill="none" stroke="#94a3b8"
+                                            stroke-opacity="0.65" stroke-width="1" stroke-dasharray="4 3" />
+                                        <line x1="4" y1="30" x2="4" y2="48" stroke="#94a3b8" stroke-opacity="0.65"
+                                            stroke-width="1" stroke-dasharray="3 2" />
+                                        <line x1="112" y1="30" x2="112" y2="48" stroke="#94a3b8" stroke-opacity="0.65"
+                                            stroke-width="1" stroke-dasharray="3 2" />
+                                        <line x1="58" y1="60" x2="58" y2="78" stroke="#38bdf8" stroke-opacity="0.8"
+                                            stroke-width="1.2" />
+                                        <text x="58" y="132" text-anchor="middle" fill="#38bdf8" font-size="8.5"
+                                            font-family="monospace" font-weight="bold">BIM &amp; 3D SPATIAL</text>
+                                    </g>
+
+                                    <!-- Bottom Blueprint Title Strip -->
+                                    <line x1="24" y1="184" x2="396" y2="184" stroke="#f48525" stroke-opacity="0.35"
+                                        stroke-width="1" />
+                                    <text x="210" y="198" text-anchor="middle" fill="#f48525" font-size="9"
+                                        font-family="monospace" font-weight="bold">BLUEPRINTS &middot; FLOOR PLANS
+                                        &middot; CAD &middot; BIM &middot; 3D VISUALIZATION</text>
+                                </svg>
+
+                                <span
+                                    class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-primary/40 text-[11px] font-display font-bold text-primary tracking-wide">
+                                    CAD &amp; Spatial Dev
+                                </span>
+                                <div
+                                    class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-transparent">
+                                </div>
+                            </div>
+
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex justify-between items-start gap-3 mb-3">
+                                    <h3
+                                        class="text-white text-xl font-bold font-display group-hover:text-primary transition-colors">
+                                        Blueprints, Floor Plans &amp; Spatial Development
+                                    </h3>
+                                    <a class="text-gray-500 hover:text-primary transition-colors shrink-0"
+                                        href="#contact" title="Inquire about CAD & BIM drafting">
+                                        <span class="material-symbols-outlined">arrow_outward</span>
+                                    </a>
+                                </div>
+                                <p class="text-gray-400 text-sm mb-6 flex-grow leading-relaxed">
+                                    Precision 2D blueprints, dimensioned floor plans, CAD drafting, BIM modeling, and 3D
+                                    spatial development tailored for residential and commercial spaces.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mt-auto">
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">AutoCAD</span>
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">BIM
+                                        / IFC</span>
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Sweet
+                                        Home 3D</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Case Study 2: ScaleSyncs Pro Ecosystem -->
+                        <article data-category="Full-Stack & SaaS"
+                            class="portfolio-card group flex flex-col bg-surface-dark/60 rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
+                            <div
+                                class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center group-hover:bg-[#251f1a] transition-colors border-b border-border-dark">
+                                <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
+
+                                <div
+                                    class="relative z-10 w-32 h-48 bg-[#181411] rounded-[2rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-2 group-hover:scale-105 transition-all duration-500">
+                                    <img src="images/ScaleSyncsProScreen.png" alt="ScaleSyncs Pro Ecosystem Interface"
+                                        class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
+                                </div>
+
+                                <span
+                                    class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-teal-400/40 text-[11px] font-display font-bold text-teal-300 tracking-wide">
+                                    Full-Stack &amp; SaaS
+                                </span>
+                                <a href="https://scalesyncs.pro" target="_blank" rel="noopener noreferrer"
+                                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-border-dark text-[11px] font-mono text-gray-300 hover:text-teal-300 hover:border-teal-400/50 transition-colors">
+                                    scalesyncs.pro &nearr;
+                                </a>
+                                <div
+                                    class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-400 to-transparent">
+                                </div>
+                            </div>
+
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex justify-between items-start gap-3 mb-3">
+                                    <h3
+                                        class="text-white text-xl font-bold font-display group-hover:text-teal-300 transition-colors">
+                                        ScaleSyncs Pro Ecosystem
+                                    </h3>
+                                    <a class="text-gray-500 hover:text-teal-300 transition-colors shrink-0"
+                                        href="https://scalesyncs.pro" target="_blank" rel="noopener noreferrer"
+                                        title="Visit ScaleSyncs Pro">
+                                        <span class="material-symbols-outlined">arrow_outward</span>
+                                    </a>
+                                </div>
+                                <p class="text-gray-400 text-sm mb-6 flex-grow leading-relaxed">
+                                    Multi-platform SaaS suite, marketplace, and social community for reptile breeders
+                                    and keepers featuring live Stripe Embedded Checkout, husbandry tracking, and morph
+                                    genetics.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mt-auto">
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Flutter/Dart</span>
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Firebase</span>
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Stripe</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Case Study 3: FreshToday & SugarBuddy -->
+                        <article data-category="Full-Stack & SaaS"
+                            class="portfolio-card group flex flex-col bg-surface-dark/60 rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
+                            <div class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center gap-5 group-hover:bg-[#251f1a] transition-colors border-b border-border-dark cursor-pointer"
+                                id="freshTodayVideoBtn" title="Watch FreshToday Demo">
+                                <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
+
+                                <div
+                                    class="relative z-10 w-28 h-44 bg-[#181411] rounded-[1.75rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:-rotate-2 group-hover:scale-105 transition-all duration-500">
+                                    <img src="images/FreshTodayScreen.png" alt="FreshToday App"
+                                        class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
+                                    <div
+                                        class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        <div
+                                            class="w-10 h-10 rounded-full bg-emerald-500 flex items-center justify-center shadow-lg">
+                                            <span
+                                                class="material-symbols-outlined text-black text-2xl">play_arrow</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div
+                                    class="relative z-10 w-28 h-44 bg-[#181411] rounded-[1.75rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-2 group-hover:scale-105 transition-all duration-500">
+                                    <img src="images/SugarBuddyScreen.png" alt="SugarBuddy App"
+                                        class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
+                                </div>
+
+                                <span
+                                    class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-emerald-400/40 text-[11px] font-display font-bold text-emerald-300 tracking-wide">
+                                    Full-Stack &amp; SaaS
+                                </span>
+                                <span
+                                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-border-dark text-[11px] font-mono text-emerald-300">
+                                    Watch Demo &blacktriangleright;
+                                </span>
+                                <div
+                                    class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-400 to-transparent">
+                                </div>
+                            </div>
+
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex justify-between items-start gap-3 mb-3">
+                                    <h3
+                                        class="text-white text-xl font-bold font-display group-hover:text-emerald-300 transition-colors">
+                                        FreshToday &amp; SugarBuddy
+                                    </h3>
+                                    <div class="flex items-center gap-2 shrink-0">
+                                        <a class="text-xs font-mono text-gray-400 hover:text-emerald-300 transition-colors"
+                                            href="https://freshtoday-app.web.app/" target="_blank"
+                                            rel="noopener noreferrer" title="Open FreshToday">FreshToday &nearr;</a>
+                                        <span class="text-gray-600">&middot;</span>
+                                        <a class="text-xs font-mono text-gray-400 hover:text-primary transition-colors"
+                                            href="https://white-sky-07cdb371e.3.azurestaticapps.net/" target="_blank"
+                                            rel="noopener noreferrer" title="Open SugarBuddy">SugarBuddy &nearr;</a>
+                                    </div>
+                                </div>
+                                <p class="text-gray-400 text-sm mb-6 flex-grow leading-relaxed">
+                                    Cloud-backed progressive web applications deployed on Firebase Hosting and Azure
+                                    Static Web Apps.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mt-auto">
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">React</span>
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Firebase</span>
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Azure</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Case Study 4: Commercial & Industrial Web Builds -->
+                        <article data-category="Full-Stack & SaaS"
+                            class="portfolio-card group flex flex-col bg-surface-dark/60 rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
+                            <div
+                                class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center group-hover:bg-[#251f1a] transition-colors border-b border-border-dark p-6">
+                                <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
+
+                                <!-- Multi-Client Industrial Web Showcase Mockup -->
+                                <div
+                                    class="relative z-10 w-full max-w-sm bg-[#120f0d] rounded-xl border border-border-dark shadow-2xl overflow-hidden group-hover:scale-[1.02] transition-transform duration-500">
+                                    <div
+                                        class="flex items-center justify-between px-3 py-2 bg-[#1c1713] border-b border-border-dark">
+                                        <div class="flex gap-1.5">
+                                            <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-green-500/80"></span>
+                                        </div>
+                                        <span class="text-[10px] font-mono text-gray-400">East Valley Commercial
+                                            Builds</span>
+                                    </div>
+                                    <div class="p-3.5 space-y-2.5">
+                                        <div
+                                            class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
+                                            <div class="flex items-center gap-2.5">
+                                                <span
+                                                    class="material-symbols-outlined text-primary text-lg">construction</span>
+                                                <span class="text-white text-xs font-display font-bold">State 48
+                                                    Welding</span>
+                                            </div>
+                                            <span class="text-[10px] font-mono text-emerald-400">Live Quote Flow</span>
+                                        </div>
+                                        <div
+                                            class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
+                                            <div class="flex items-center gap-2.5">
+                                                <span
+                                                    class="material-symbols-outlined text-orange-400 text-lg">local_fire_department</span>
+                                                <span class="text-white text-xs font-display font-bold">Inferno
+                                                    Coatings</span>
+                                            </div>
+                                            <span class="text-[10px] font-mono text-emerald-400">Lead Gen + SEO</span>
+                                        </div>
+                                        <div
+                                            class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
+                                            <div class="flex items-center gap-2.5">
+                                                <span
+                                                    class="material-symbols-outlined text-amber-300 text-lg">flare</span>
+                                                <span class="text-white text-xs font-display font-bold">Heatwave
+                                                    Coatings</span>
+                                            </div>
+                                            <span class="text-[10px] font-mono text-emerald-400">Cloudflare Edge</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <span
+                                    class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-blue-400/40 text-[11px] font-display font-bold text-blue-300 tracking-wide">
+                                    Full-Stack &amp; SaaS
+                                </span>
+                                <div
+                                    class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-transparent">
+                                </div>
+                            </div>
+
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex justify-between items-start gap-3 mb-3">
+                                    <h3
+                                        class="text-white text-xl font-bold font-display group-hover:text-blue-300 transition-colors">
+                                        Commercial &amp; Industrial Web Builds — State 48 Welding, Inferno Coatings,
+                                        Heatwave Coatings
+                                    </h3>
+                                    <a class="text-gray-500 hover:text-blue-300 transition-colors shrink-0"
+                                        href="#contact" title="Request a commercial web build">
+                                        <span class="material-symbols-outlined">arrow_outward</span>
+                                    </a>
+                                </div>
+                                <p class="text-gray-400 text-sm mb-6 flex-grow leading-relaxed">
+                                    Responsive lead-generation websites and custom quote workflows for East Valley
+                                    fabrication and coating businesses.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mt-auto">
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">HTML/Tailwind</span>
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Cloudflare</span>
+                                    <span
+                                        class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Firebase</span>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mid-Page CTA -->
         <section class="relative py-24 px-4 overflow-hidden">
             <div class="absolute inset-0 z-0 bg-[#181411]/90"></div>
             <div class="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center gap-6">
                 <h2 class="text-white text-3xl md:text-5xl font-bold font-display leading-tight">Ready to build your
-                    next project?</h2>
-                <p class="text-gray-300 text-lg max-w-xl">Let's turn your ideas into robust, scalable software. Get in
-                    touch for a free consultation.</p>
+                    next digital or spatial project?</h2>
+                <p class="text-gray-300 text-lg max-w-xl">From cloud applications and AI workflows to 2D blueprints and
+                    3D spatial models—get in touch for a free consultation.</p>
                 <div class="flex flex-col sm:flex-row gap-4 mt-4 w-full justify-center">
                     <a href="#contact"
                         class="flex items-center justify-center rounded-lg h-12 px-8 bg-primary hover:bg-primary-dark transition-colors text-[#181411] text-lg font-bold font-display shadow-lg w-full sm:w-auto">
                         Start a Project
                     </a>
-                    <a href="#portfolio" class="w-full sm:w-auto">
-                        <button
-                            class="flex items-center justify-center rounded-lg h-12 px-8 bg-transparent border-2 border-white/20 hover:border-primary hover:text-primary transition-colors text-white text-lg font-bold font-display w-full">
-                            View Portfolio
-                        </button>
+                    <a href="#portfolio"
+                        class="flex items-center justify-center rounded-lg h-12 px-8 bg-transparent border-2 border-white/20 hover:border-primary hover:text-primary transition-colors text-white text-lg font-bold font-display w-full sm:w-auto">
+                        View Portfolio
                     </a>
                 </div>
             </div>
         </section>
+
+        <!-- Contact Form Section -->
         <section class="py-24 px-4 bg-[#181411] relative overflow-hidden" id="contact">
             <div class="absolute inset-0 z-0 bg-gradient-to-b from-[#181411] via-[#181411]/90 to-[#181411]"></div>
             <div
@@ -249,14 +773,22 @@
                     </h2>
                     <h3 class="text-white text-3xl md:text-5xl font-bold font-display leading-tight mb-6">Let's build
                         something <span class="text-primary">extraordinary</span>.</h3>
-                    <p class="text-gray-300 text-lg mb-8">Ready to turn your ideas into robust, scalable software? Fill
-                        out the form and our team will get back to you within 24 hours.</p>
+                    <p class="text-gray-300 text-lg mb-6">Ready to turn your ideas into scalable software, AI
+                        automation, or precision CAD &amp; BIM plans? Fill out the form and our team will get back to
+                        you within 24 hours.</p>
+                    <a href="mailto:dev@shellstack.dev"
+                        class="inline-flex items-center gap-2 text-primary hover:text-orange-300 font-display font-medium transition-colors w-fit">
+                        <span class="material-symbols-outlined text-xl">mail</span>
+                        dev@shellstack.dev
+                    </a>
                 </div>
                 <div class="bg-background-dark p-6 md:p-8 rounded-xl border border-border-dark shadow-inner">
                     <div id="successMessage"
-                        class="hidden mb-6 p-4 rounded-lg bg-primary/10 border border-primary/50 text-primary flex items-center gap-3">
-                        <span class="material-symbols-outlined">check_circle</span>
-                        <p class="font-medium text-sm">Message sent successfully! We will get back to you soon.</p>
+                        class="hidden mb-6 p-4 rounded-lg bg-primary/10 border border-primary/50 text-primary">
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined">check_circle</span>
+                            <p class="font-medium text-sm">Message sent successfully! We will get back to you soon.</p>
+                        </div>
                     </div>
                     <form class="flex flex-col gap-4" id="contactForm">
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -265,27 +797,29 @@
                                     for="name">Name</label>
                                 <input required
                                     class="bg-surface-dark border border-border-dark rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder-gray-600"
-                                    id="name" placeholder="John Doe" type="text" />
+                                    id="name" name="name" placeholder="John Doe" type="text" />
                             </div>
                             <div class="flex flex-col gap-2">
                                 <label class="text-xs font-bold text-gray-400 uppercase tracking-wider"
                                     for="email">Email</label>
                                 <input required
                                     class="bg-surface-dark border border-border-dark rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder-gray-600"
-                                    id="email" placeholder="john@example.com" type="email" />
+                                    id="email" name="email" placeholder="john@example.com" type="email" />
                             </div>
                         </div>
                         <div class="flex flex-col gap-2">
                             <label class="text-xs font-bold text-gray-400 uppercase tracking-wider"
-                                for="service">Service Interest</label>
+                                for="service">Project Type / Service Interest</label>
                             <select
                                 class="bg-surface-dark border border-border-dark rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
-                                id="service">
-                                <option>Full-Stack Development</option>
-                                <option>UI/UX Design</option>
-                                <option>Mobile App</option>
-                                <option>Backend System</option>
-                                <option>Other</option>
+                                id="service" name="projectType">
+                                <option value="Full-Stack Development">Full-Stack Development</option>
+                                <option value="Mobile App / SaaS">Mobile App / SaaS</option>
+                                <option value="Cloud & AI Automation">Cloud &amp; AI Automation</option>
+                                <option value="CAD Drafting / 2D Blueprints / 3D Walkthrough">CAD Drafting / 2D
+                                    Blueprints / 3D Walkthrough</option>
+                                <option value="UI/UX Design">UI/UX Design</option>
+                                <option value="Other">Other</option>
                             </select>
                         </div>
                         <div class="flex flex-col gap-2">
@@ -293,10 +827,11 @@
                                 for="message">Message</label>
                             <textarea required
                                 class="bg-surface-dark border border-border-dark rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder-gray-600"
-                                id="message" placeholder="Tell us about your project..." rows="4"></textarea>
+                                id="message" name="message" placeholder="Tell us about your project..."
+                                rows="4"></textarea>
                         </div>
                         <button
-                            class="mt-4 flex items-center justify-center rounded-lg h-12 px-8 bg-primary hover:bg-primary-dark transition-colors text-[#181411] text-base font-bold font-display shadow-lg hover:shadow-primary/20 hover:-translate-y-0.5"
+                            class="mt-4 flex items-center justify-center rounded-lg h-12 px-8 bg-primary hover:bg-primary-dark transition-colors text-[#181411] text-base font-bold font-display shadow-lg hover:shadow-primary/20 hover:-translate-y-0.5 cursor-pointer"
                             id="submitBtn" type="submit">
                             Send Message
                         </button>
@@ -304,290 +839,78 @@
                 </div>
             </div>
         </section>
-        <section id="portfolio"
-            class="relative py-20 px-4 md:px-10 border-b border-border-dark border-t border-t-[#393028] overflow-hidden">
-            <div class="absolute inset-0 z-0 bg-grid-pattern opacity-[0.07] pointer-events-none code-bg"></div>
-            <div
-                class="absolute top-0 right-0 w-[400px] h-[400px] bg-primary/5 rounded-full blur-[100px] pointer-events-none">
-            </div>
-            <div class="relative z-10 max-w-[1280px] mx-auto">
-                <div
-                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-dark border border-border-dark text-xs text-primary font-medium mb-4">
-                    <span class="material-symbols-outlined text-sm">folder_open</span>
-                    Portfolio
-                </div>
-                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-                    <div class="max-w-2xl">
-                        <h1 class="text-white font-display text-4xl md:text-5xl font-bold mb-4 glow-text">Featured
-                            Projects
-                        </h1>
-                        <p class="text-gray-400 text-lg leading-relaxed">
-                            Explore a collection of our recent work, ranging from enterprise dashboards to
-                            high-performance mobile applications. We build scalable solutions that drive business
-                            growth.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="py-16 px-4 md:px-10 bg-[#14110e]">
-            <div class="max-w-[1280px] mx-auto">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-                    <article
-                        class="group flex flex-col card-gradient rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
-                        <div class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center group-hover:bg-[#251f1a] transition-colors border-b border-border-dark cursor-pointer"
-                            id="freshTodayVideoBtn">
-                            <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
-
-                            <div
-                                class="relative z-10 w-32 h-48 bg-[#181411] rounded-[2rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-2 group-hover:scale-105 transition-all duration-500">
-                                <img src="images/FreshTodayScreen.png" alt="Fresh Today App"
-                                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
-
-                                <div
-                                    class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                    <div
-                                        class="w-12 h-12 rounded-full bg-emerald-500 flex items-center justify-center shadow-lg">
-                                        <span class="material-symbols-outlined text-black text-3xl">play_arrow</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div
-                                class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-400 to-transparent">
-                            </div>
-                        </div>
-
-                        <div class="p-6 flex flex-col flex-grow">
-                            <div class="flex justify-between items-start mb-3">
-                                <h3
-                                    class="text-white text-xl font-bold font-display group-hover:text-emerald-300 transition-colors">
-                                    Fresh Today - Sobriety Progress App
-                                </h3>
-                                <a class="text-gray-500 hover:text-emerald-300 transition-colors"
-                                    href="https://freshtoday-app.web.app/" target="_blank">
-                                    <span class="material-symbols-outlined">arrow_outward</span>
-                                </a>
-                            </div>
-                            <p class="text-gray-400 text-sm mb-6 flex-grow leading-relaxed">
-                                FreshToday is a sobriety and wellness app that helps users stay drug and alcohol free by
-                                tracking progress, building healthy habits, and staying motivated with daily
-                                encouragement and challenges—one fresh day at a time.
-                            </p>
-                            <div class="flex flex-wrap gap-2 mt-auto">
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Flutter</span>
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Dart</span>
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Firebase</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article
-                        class="group flex flex-col card-gradient rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
-                        <div class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center group-hover:bg-[#251f1a] transition-colors border-b border-border-dark cursor-pointer"
-                            id="reptiGramVideoBtn">
-                            <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
-
-                            <div
-                                class="relative z-10 w-32 h-48 bg-[#181411] rounded-[2rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-2 group-hover:scale-105 transition-all duration-500">
-                                <img src="images/ReptiScreen.png" alt="ReptiGram App Screen"
-                                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
-
-                                <div
-                                    class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                    <div
-                                        class="w-12 h-12 rounded-full bg-teal-500 flex items-center justify-center shadow-lg">
-                                        <span class="material-symbols-outlined text-black text-3xl">play_arrow</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div
-                                class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-400 to-transparent">
-                            </div>
-                        </div>
-
-                        <div class="p-6 flex flex-col flex-grow">
-                            <div class="flex justify-between items-start mb-3">
-                                <h3
-                                    class="text-white text-xl font-bold font-display group-hover:text-teal-300 transition-colors">
-                                    ReptiGram - Social Media App</h3>
-                                <a class="text-gray-500 hover:text-teal-300 transition-colors"
-                                    href="https://reptigram.com/" target="_blank"><span
-                                        class="material-symbols-outlined">arrow_outward</span></a>
-                            </div>
-                            <p class="text-gray-400 text-sm mb-6 flex-grow leading-relaxed">ReptiGram is a social media
-                                platform built for reptile enthusiasts to share photos, videos, and updates, connect
-                                with breeders and keepers, and showcase their reptiles—all in one community designed
-                                specifically for the reptile world.</p>
-                            <div class="flex flex-wrap gap-2 mt-auto">
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Flutter</span>
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Dart</span>
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Firestore</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article
-                        class="group flex flex-col card-gradient rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
-                        <div class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center group-hover:bg-[#251f1a] transition-colors border-b border-border-dark cursor-pointer"
-                            id="sugarBuddyVideoBtn">
-                            <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
-
-                            <div
-                                class="relative z-10 w-32 h-48 bg-[#181411] rounded-[2rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:-rotate-2 group-hover:scale-105 transition-all duration-500">
-                                <img src="images/SugarBuddyScreen.png" alt="Sugar Buddy App Screen"
-                                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
-
-                                <div
-                                    class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                    <div
-                                        class="w-12 h-12 rounded-full bg-primary flex items-center justify-center shadow-lg">
-                                        <span class="material-symbols-outlined text-black text-3xl">play_arrow</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div
-                                class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-transparent">
-                            </div>
-                        </div>
-
-                        <div class="p-6 flex flex-col flex-grow">
-                            <div class="flex justify-between items-start mb-3">
-                                <h3
-                                    class="text-white text-xl font-bold font-display group-hover:text-primary transition-colors">
-                                    Sugar Buddy - Diabetes Habit Tracker</h3>
-                                <a class="text-gray-500 hover:text-primary transition-colors"
-                                    href="https://white-sky-07cdb371e.3.azurestaticapps.net/" target="_blank"><span
-                                        class="material-symbols-outlined">arrow_outward</span></a>
-                            </div>
-                            <p class="text-gray-400 text-sm mb-6 flex-grow leading-relaxed">Sugar Buddy is a simple,
-                                supportive app designed to help people track their blood sugar levels, medication,
-                                diet, and exercise. It simplifies diabetes management, helping users build healthy
-                                habits for long-term wellness.</p>
-                            <div class="flex flex-wrap gap-2 mt-auto">
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Flutter</span>
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Azure</span>
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">NoSQL</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article
-                        class="group flex flex-col card-gradient rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
-                        <div class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center group-hover:bg-[#251f1a] transition-colors border-b border-border-dark cursor-pointer"
-                            id="repfilesVideoBtn">
-                            <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
-
-                            <div
-                                class="relative z-10 w-32 h-48 bg-[#181411] rounded-[2rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-1 group-hover:scale-105 transition-all duration-500">
-                                <img src="images/RepfilesScreen.png" alt="Repfiles App Screen"
-                                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
-
-                                <div
-                                    class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                    <div
-                                        class="w-12 h-12 rounded-full bg-blue-500 flex items-center justify-center shadow-lg">
-                                        <span class="material-symbols-outlined text-black text-3xl">play_arrow</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div
-                                class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-transparent">
-                            </div>
-                        </div>
-
-                        <div class="p-6 flex flex-col flex-grow">
-                            <div class="flex justify-between items-start mb-3">
-                                <h3
-                                    class="text-white text-xl font-bold font-display group-hover:text-blue-300 transition-colors">
-                                    Repfiles - Document Management</h3>
-                                <a class="text-gray-500 hover:text-blue-300 transition-colors"
-                                    href="https://repfiles.com/" target="_blank"><span
-                                        class="material-symbols-outlined">arrow_outward</span></a>
-                            </div>
-                            <p class="text-gray-400 text-sm mb-6 flex-grow leading-relaxed">Repfiles provides a simple,
-                                efficient system for manufacturers and their sales representatives to organize, express,
-                                and manage their most current sales and marketing materials, ensuring consistency
-                                across the entire sales chain.</p>
-                            <div class="flex flex-wrap gap-2 mt-auto">
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">React</span>
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">Node.js</span>
-                                <span
-                                    class="px-2.5 py-1 bg-[#181411] rounded border border-border-dark text-xs font-medium text-gray-300">AWS
-                                    S3</span>
-                            </div>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
     </main>
+
+    <!-- Footer -->
     <footer class="bg-[#110e0c] border-t border-border-dark py-12 px-4 md:px-10">
         <div class="max-w-[1280px] mx-auto">
             <div class="flex flex-col md:flex-row justify-between items-start gap-10 mb-10">
-                <div class="flex flex-col gap-4 max-w-xs">
+                <div class="flex flex-col gap-4 max-w-md">
                     <div class="flex items-center gap-2 text-white">
                         <span class="material-symbols-outlined text-primary">terminal</span>
                         <h3 class="text-xl font-bold font-display">ShellStackDev</h3>
                     </div>
-                    <p class="text-gray-500 text-sm">Empowering businesses with cutting-edge software solutions. Built
-                        for scale, designed for users.</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        End-to-end digital &amp; spatial development—combining cloud software, AI automation, and
+                        precision 2D/3D CAD &amp; BIM planning.
+                    </p>
+                    <a href="mailto:dev@shellstack.dev"
+                        class="inline-flex items-center gap-2 text-primary hover:text-orange-300 text-sm font-display font-medium transition-colors w-fit">
+                        <span class="material-symbols-outlined text-base">mail</span>
+                        dev@shellstack.dev
+                    </a>
+                    <p class="text-gray-500 text-xs leading-relaxed border-l-2 border-primary/40 pl-3">
+                        <span class="text-gray-400 font-medium">CAD &amp; BIM Scope Note:</span> Residential CAD &amp;
+                        BIM deliverables provide conceptual and construction layout plans, framing schematics, and 3D
+                        visualizations, with third-party PE/SE stamping available upon request.
+                    </p>
                 </div>
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-10 md:gap-20 w-full md:w-auto">
                     <div class="flex flex-col gap-4">
-                        <h4 class="text-white font-bold font-display">Company</h4>
-                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">About</a>
-                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Careers</a>
-                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Blog</a>
+                        <h4 class="text-white font-bold font-display">Navigate</h4>
+                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#hero">Overview</a>
+                        <a class="text-gray-400 hover:text-primary text-sm transition-colors"
+                            href="#portfolio">Portfolio</a>
+                        <a class="text-gray-400 hover:text-primary text-sm transition-colors"
+                            href="#contact">Contact</a>
                     </div>
                     <div class="flex flex-col gap-4">
                         <h4 class="text-white font-bold font-display">Services</h4>
-                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Web Dev</a>
-                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Mobile Apps</a>
-                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Consulting</a>
+                        <a class="text-gray-400 hover:text-primary text-sm transition-colors"
+                            href="#services">Full-Stack
+                            Web</a>
+                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#services">Mobile
+                            &amp; SaaS</a>
+                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#services">AI
+                            Automation</a>
+                        <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#services">CAD &amp;
+                            BIM Dev</a>
                     </div>
                     <div class="flex flex-col gap-4 col-span-2 md:col-span-1">
                         <h4 class="text-white font-bold font-display">Social</h4>
                         <div class="flex gap-4">
                             <a class="text-gray-400 hover:text-white transition-colors bg-surface-dark p-2 rounded-full border border-border-dark"
-                                href="#">
+                                href="#contact">
                                 <span class="sr-only">Twitter</span>
-                                <svg class="h-4 w-4" fill="currentColor" viewbox="0 0 24 24">
+                                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
                                     <path
                                         d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z">
                                     </path>
                                 </svg>
                             </a>
                             <a class="text-gray-400 hover:text-white transition-colors bg-surface-dark p-2 rounded-full border border-border-dark"
-                                href="#">
+                                href="#contact">
                                 <span class="sr-only">GitHub</span>
-                                <svg class="h-4 w-4" fill="currentColor" viewbox="0 0 24 24">
+                                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
                                     <path clip-rule="evenodd"
                                         d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
                                         fill-rule="evenodd"></path>
                                 </svg>
                             </a>
                             <a class="text-gray-400 hover:text-white transition-colors bg-surface-dark p-2 rounded-full border border-border-dark"
-                                href="#">
+                                href="#contact">
                                 <span class="sr-only">LinkedIn</span>
-                                <svg class="h-4 w-4" fill="currentColor" viewbox="0 0 24 24">
+                                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
                                     <path clip-rule="evenodd"
                                         d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
                                         fill-rule="evenodd"></path>
@@ -598,7 +921,7 @@
                 </div>
             </div>
             <div class="border-t border-border-dark pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-gray-600 text-xs">© 2026 ShellStackDev, LLC. All rights reserved.</p>
+                <p class="text-gray-600 text-xs">&copy; 2026 ShellStackDev, LLC. All rights reserved.</p>
                 <div class="flex gap-6">
                     <a class="text-gray-600 hover:text-gray-400 text-xs transition-colors" href="#">Privacy Policy</a>
                     <a class="text-gray-600 hover:text-gray-400 text-xs transition-colors" href="#">Terms of Service</a>
@@ -607,6 +930,54 @@
         </div>
     </footer>
 
+    <!-- Portfolio Category Filter Logic (Zero-Dependency Vanilla JS) -->
+    <script>
+        (function () {
+            const filterButtons = document.querySelectorAll('.portfolio-filter-btn');
+            const portfolioCards = document.querySelectorAll('.portfolio-card');
+            const activeClasses = [
+                'bg-primary',
+                'text-[#181411]',
+                'border-primary',
+                'font-bold',
+                'shadow-[0_0_15px_rgba(244,133,37,0.25)]'
+            ];
+            const inactiveClasses = [
+                'bg-surface-dark',
+                'text-gray-300',
+                'border-border-dark',
+                'font-medium',
+                'hover:border-primary/50',
+                'hover:text-white'
+            ];
+
+            filterButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const selectedFilter = btn.dataset.filter;
+
+                    filterButtons.forEach((otherBtn) => {
+                        const isSelected = otherBtn === btn;
+                        otherBtn.setAttribute('aria-pressed', String(isSelected));
+                        if (isSelected) {
+                            otherBtn.classList.remove(...inactiveClasses);
+                            otherBtn.classList.add(...activeClasses);
+                        } else {
+                            otherBtn.classList.remove(...activeClasses);
+                            otherBtn.classList.add(...inactiveClasses);
+                        }
+                    });
+
+                    portfolioCards.forEach((card) => {
+                        const matches = selectedFilter === 'All' || card.dataset.category === selectedFilter;
+                        card.classList.toggle('hidden', !matches);
+                        card.classList.toggle('flex', matches);
+                    });
+                });
+            });
+        })();
+    </script>
+
+    <!-- Firebase Firestore Contact Form & Video Modal Logic -->
     <script type="module">
         // 1. Firebase Imports
         import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
@@ -634,16 +1005,19 @@
                 submitBtn.disabled = true;
                 submitBtn.innerText = 'Sending...';
 
+                const selectedService = document.getElementById('service').value;
                 const formData = {
                     name: document.getElementById('name').value,
                     email: document.getElementById('email').value,
-                    service: document.getElementById('service').value,
+                    service: selectedService,
+                    projectType: selectedService,
                     message: document.getElementById('message').value,
                     timestamp: serverTimestamp()
                 };
 
                 try {
                     await addDoc(collection(db, "quotes"), formData);
+                    contactForm.classList.remove('flex');
                     contactForm.classList.add('hidden');
                     const successBox = document.getElementById('successMessage');
                     successBox.classList.remove('hidden');
@@ -680,10 +1054,9 @@
             });
 
             try {
-                // --- ADDED LOOP LOGIC HERE ---
                 demoVideo.muted = true;
-                demoVideo.loop = true; // This tells the browser to restart when finished
-                demoVideo.load();      // Re-loads the video to ensure it starts from 0s
+                demoVideo.loop = true;
+                demoVideo.load();
 
                 await new Promise(resolve => setTimeout(resolve, 100));
 
@@ -715,7 +1088,6 @@
             }, 300);
         };
 
-        // Listeners
         if (freshTodayBtn) freshTodayBtn.addEventListener('click', openFreshTodayModal);
         if (closeVideoModal) closeVideoModal.addEventListener('click', hideVideoModal);
         if (videoModal) {
@@ -729,6 +1101,7 @@
             }
         });
     </script>
+
     <!-- Video Lightbox Modal -->
     <div id="freshTodayVideoModal"
         class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md opacity-0 transition-opacity duration-300">
