@@ -394,11 +394,19 @@
                         <article data-category="CAD & Spatial Dev"
                             class="portfolio-card group flex flex-col bg-surface-dark/60 rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
                             <div
-                                class="h-64 bg-[#17191d] relative overflow-hidden flex items-center justify-center group-hover:bg-[#1b1e24] transition-colors border-b border-border-dark p-6">
-                                <!-- Generic CAD / BIM & Spatial Blueprint SVG -->
-                                <svg class="w-full h-full max-w-md" viewBox="0 0 420 210" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg" role="img"
-                                    aria-label="Architectural blueprint floor plan and 3D BIM spatial wireframe schematic">
+                                class="min-h-[18rem] bg-[#17191d] relative overflow-hidden flex flex-col justify-between group-hover:bg-[#1b1e24] transition-colors border-b border-border-dark">
+                                <div class="relative z-20 flex items-center justify-between px-3 pt-3">
+                                    <span
+                                        class="px-2.5 py-1 rounded-md bg-[#181411]/90 border border-primary/40 text-[11px] font-display font-bold text-primary tracking-wide">
+                                        CAD &amp; Spatial Dev
+                                    </span>
+                                </div>
+
+                                <div class="relative z-10 flex-1 flex items-center justify-center px-5 pt-2 pb-5">
+                                    <!-- Generic CAD / BIM & Spatial Blueprint SVG -->
+                                    <svg class="w-full h-48 max-w-md" viewBox="0 0 420 210" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg" role="img"
+                                        aria-label="Architectural blueprint floor plan and 3D BIM spatial wireframe schematic">
                                     <!-- Subtle Blueprint Grid -->
                                     <defs>
                                         <pattern id="bpGrid" width="20" height="20" patternUnits="userSpaceOnUse">
@@ -483,12 +491,9 @@
                                     <text x="210" y="198" text-anchor="middle" fill="#f48525" font-size="9"
                                         font-family="monospace" font-weight="bold">BLUEPRINTS &middot; FLOOR PLANS
                                         &middot; CAD &middot; BIM &middot; 3D VISUALIZATION</text>
-                                </svg>
+                                    </svg>
+                                </div>
 
-                                <span
-                                    class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-primary/40 text-[11px] font-display font-bold text-primary tracking-wide">
-                                    CAD &amp; Spatial Dev
-                                </span>
                                 <div
                                     class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-transparent">
                                 </div>
@@ -526,23 +531,30 @@
                         <article data-category="Full-Stack & SaaS"
                             class="portfolio-card group flex flex-col bg-surface-dark/60 rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
                             <div
-                                class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center group-hover:bg-[#251f1a] transition-colors border-b border-border-dark">
+                                class="min-h-[18rem] bg-[#1f1a16] relative overflow-hidden flex flex-col justify-between group-hover:bg-[#251f1a] transition-colors border-b border-border-dark">
                                 <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
 
-                                <div
-                                    class="relative z-10 w-32 h-48 bg-[#181411] rounded-[2rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-2 group-hover:scale-105 transition-all duration-500">
-                                    <img src="images/ScaleSyncsProScreen.png" alt="ScaleSyncs Pro Ecosystem Interface"
-                                        class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
+                                <div class="relative z-20 flex items-center justify-between px-3 pt-3">
+                                    <span
+                                        class="px-2.5 py-1 rounded-md bg-[#181411]/90 border border-teal-400/40 text-[11px] font-display font-bold text-teal-300 tracking-wide">
+                                        Full-Stack &amp; SaaS
+                                    </span>
                                 </div>
 
-                                <span
-                                    class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-teal-400/40 text-[11px] font-display font-bold text-teal-300 tracking-wide">
-                                    Full-Stack &amp; SaaS
-                                </span>
-                                <a href="https://scalesyncs.pro" target="_blank" rel="noopener noreferrer"
-                                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-border-dark text-[11px] font-mono text-gray-300 hover:text-teal-300 hover:border-teal-400/50 transition-colors">
-                                    scalesyncs.pro &nearr;
-                                </a>
+                                <div class="relative z-10 flex-1 flex items-center justify-center px-4 py-2">
+                                    <div
+                                        class="w-32 h-48 bg-[#181411] rounded-[2rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-2 group-hover:scale-105 transition-all duration-500">
+                                        <img src="images/ScaleSyncsProScreen.png" alt="ScaleSyncs Pro Ecosystem Interface"
+                                            class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
+                                    </div>
+                                </div>
+
+                                <div class="relative z-20 flex items-center justify-end px-3 pb-3">
+                                    <a href="https://scalesyncs.pro" target="_blank" rel="noopener noreferrer"
+                                        class="px-2.5 py-1 rounded-md bg-[#181411]/90 border border-border-dark text-[11px] font-mono text-gray-300 hover:text-teal-300 hover:border-teal-400/50 transition-colors">
+                                        scalesyncs.pro &nearr;
+                                    </a>
+                                </div>
                                 <div
                                     class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-400 to-transparent">
                                 </div>
@@ -579,45 +591,52 @@
                         <!-- Case Study 3: FreshToday & SugarBuddy -->
                         <article data-category="Full-Stack & SaaS"
                             class="portfolio-card group flex flex-col bg-surface-dark/60 rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
-                            <div class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center gap-5 group-hover:bg-[#251f1a] transition-colors border-b border-border-dark cursor-pointer"
+                            <div class="min-h-[18rem] bg-[#1f1a16] relative overflow-hidden flex flex-col justify-between group-hover:bg-[#251f1a] transition-colors border-b border-border-dark cursor-pointer"
                                 id="freshTodayVideoBtn" title="Watch FreshToday Demo">
                                 <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
 
-                                <div
-                                    class="relative z-10 w-28 h-44 bg-[#181411] rounded-[1.75rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:-rotate-2 group-hover:scale-105 transition-all duration-500">
-                                    <img src="images/FreshTodayScreen.png" alt="FreshToday App"
-                                        class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
+                                <div class="relative z-20 flex items-center justify-between px-3 pt-3">
+                                    <span
+                                        class="px-2.5 py-1 rounded-md bg-[#181411]/90 border border-emerald-400/40 text-[11px] font-display font-bold text-emerald-300 tracking-wide">
+                                        Full-Stack &amp; SaaS
+                                    </span>
+                                </div>
+
+                                <div class="relative z-10 flex-1 flex items-center justify-center gap-4 sm:gap-5 px-4 py-2">
                                     <div
-                                        class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        class="relative w-28 h-44 bg-[#181411] rounded-[1.75rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:-rotate-2 group-hover:scale-105 transition-all duration-500">
+                                        <img src="images/FreshTodayScreen.png" alt="FreshToday App"
+                                            class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
                                         <div
-                                            class="w-10 h-10 rounded-full bg-emerald-500 flex items-center justify-center shadow-lg">
-                                            <span
-                                                class="material-symbols-outlined text-black text-2xl">play_arrow</span>
+                                            class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-100 lg:opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-emerald-500 flex items-center justify-center shadow-lg">
+                                                <span
+                                                    class="material-symbols-outlined text-black text-2xl">play_arrow</span>
+                                            </div>
                                         </div>
+                                    </div>
+
+                                    <div
+                                        class="w-28 h-44 bg-[#181411] rounded-[1.75rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-2 group-hover:scale-105 transition-all duration-500">
+                                        <img src="images/SugarBuddyScreen.png" alt="SugarBuddy App"
+                                            class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
                                     </div>
                                 </div>
 
-                                <div
-                                    class="relative z-10 w-28 h-44 bg-[#181411] rounded-[1.75rem] border-4 border-gray-800 shadow-2xl overflow-hidden group-hover:rotate-2 group-hover:scale-105 transition-all duration-500">
-                                    <img src="images/SugarBuddyScreen.png" alt="SugarBuddy App"
-                                        class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" />
+                                <div class="relative z-20 flex items-center justify-end px-3 pb-3">
+                                    <span
+                                        class="px-2.5 py-1 rounded-md bg-[#181411]/90 border border-border-dark text-[11px] font-mono text-emerald-300">
+                                        Watch Demo &blacktriangleright;
+                                    </span>
                                 </div>
-
-                                <span
-                                    class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-emerald-400/40 text-[11px] font-display font-bold text-emerald-300 tracking-wide">
-                                    Full-Stack &amp; SaaS
-                                </span>
-                                <span
-                                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-border-dark text-[11px] font-mono text-emerald-300">
-                                    Watch Demo &blacktriangleright;
-                                </span>
                                 <div
                                     class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-400 to-transparent">
                                 </div>
                             </div>
 
                             <div class="p-6 flex flex-col flex-grow">
-                                <div class="flex justify-between items-start gap-3 mb-3">
+                                <div class="flex flex-wrap justify-between items-start gap-x-3 gap-y-2 mb-3">
                                     <h3
                                         class="text-white text-xl font-bold font-display group-hover:text-emerald-300 transition-colors">
                                         FreshToday &amp; SugarBuddy
@@ -651,60 +670,65 @@
                         <article data-category="Full-Stack & SaaS"
                             class="portfolio-card group flex flex-col bg-surface-dark/60 rounded-xl border border-border-dark overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1 shadow-lg h-full">
                             <div
-                                class="h-64 bg-[#1f1a16] relative overflow-hidden flex items-center justify-center group-hover:bg-[#251f1a] transition-colors border-b border-border-dark p-6">
+                                class="min-h-[18rem] bg-[#1f1a16] relative overflow-hidden flex flex-col justify-between group-hover:bg-[#251f1a] transition-colors border-b border-border-dark">
                                 <div class="absolute inset-0 bg-grid-pattern opacity-[0.05]"></div>
 
+                                <div class="relative z-20 flex items-center justify-between px-3 pt-3">
+                                    <span
+                                        class="px-2.5 py-1 rounded-md bg-[#181411]/90 border border-blue-400/40 text-[11px] font-display font-bold text-blue-300 tracking-wide">
+                                        Full-Stack &amp; SaaS
+                                    </span>
+                                </div>
+
                                 <!-- Multi-Client Industrial Web Showcase Mockup -->
-                                <div
-                                    class="relative z-10 w-full max-w-sm bg-[#120f0d] rounded-xl border border-border-dark shadow-2xl overflow-hidden group-hover:scale-[1.02] transition-transform duration-500">
+                                <div class="relative z-10 flex-1 flex items-center justify-center px-4 sm:px-6 pt-3 pb-5">
                                     <div
-                                        class="flex items-center justify-between px-3 py-2 bg-[#1c1713] border-b border-border-dark">
-                                        <div class="flex gap-1.5">
-                                            <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                                            <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
-                                            <span class="w-2.5 h-2.5 rounded-full bg-green-500/80"></span>
-                                        </div>
-                                        <span class="text-[10px] font-mono text-gray-400">East Valley Commercial
-                                            Builds</span>
-                                    </div>
-                                    <div class="p-3.5 space-y-2.5">
+                                        class="w-full max-w-sm bg-[#120f0d] rounded-xl border border-border-dark shadow-2xl overflow-hidden group-hover:scale-[1.02] transition-transform duration-500">
                                         <div
-                                            class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
-                                            <div class="flex items-center gap-2.5">
-                                                <span
-                                                    class="material-symbols-outlined text-primary text-lg">construction</span>
-                                                <span class="text-white text-xs font-display font-bold">State 48
-                                                    Welding</span>
+                                            class="flex items-center justify-between gap-2 px-3 py-2 bg-[#1c1713] border-b border-border-dark">
+                                            <div class="flex gap-1.5 shrink-0">
+                                                <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
+                                                <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
+                                                <span class="w-2.5 h-2.5 rounded-full bg-green-500/80"></span>
                                             </div>
-                                            <span class="text-[10px] font-mono text-emerald-400">Live Quote Flow</span>
+                                            <span class="text-[10px] font-mono text-gray-400 truncate">East Valley Commercial
+                                                Builds</span>
                                         </div>
-                                        <div
-                                            class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
-                                            <div class="flex items-center gap-2.5">
-                                                <span
-                                                    class="material-symbols-outlined text-orange-400 text-lg">local_fire_department</span>
-                                                <span class="text-white text-xs font-display font-bold">Inferno
-                                                    Coatings</span>
+                                        <div class="p-3 sm:p-3.5 space-y-2.5">
+                                            <div
+                                                class="flex items-center justify-between gap-2 px-2.5 sm:px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
+                                                <div class="flex items-center gap-2 sm:gap-2.5 min-w-0">
+                                                    <span
+                                                        class="material-symbols-outlined text-primary text-lg shrink-0">construction</span>
+                                                    <span class="text-white text-xs font-display font-bold">State 48
+                                                        Welding</span>
+                                                </div>
+                                                <span class="text-[10px] font-mono text-emerald-400 text-right shrink-0">Live Quote Flow</span>
                                             </div>
-                                            <span class="text-[10px] font-mono text-emerald-400">Lead Gen + SEO</span>
-                                        </div>
-                                        <div
-                                            class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
-                                            <div class="flex items-center gap-2.5">
-                                                <span
-                                                    class="material-symbols-outlined text-amber-300 text-lg">flare</span>
-                                                <span class="text-white text-xs font-display font-bold">Heatwave
-                                                    Coatings</span>
+                                            <div
+                                                class="flex items-center justify-between gap-2 px-2.5 sm:px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
+                                                <div class="flex items-center gap-2 sm:gap-2.5 min-w-0">
+                                                    <span
+                                                        class="material-symbols-outlined text-orange-400 text-lg shrink-0">local_fire_department</span>
+                                                    <span class="text-white text-xs font-display font-bold">Inferno
+                                                        Coatings</span>
+                                                </div>
+                                                <span class="text-[10px] font-mono text-emerald-400 text-right shrink-0">Lead Gen + SEO</span>
                                             </div>
-                                            <span class="text-[10px] font-mono text-emerald-400">Cloudflare Edge</span>
+                                            <div
+                                                class="flex items-center justify-between gap-2 px-2.5 sm:px-3 py-2 rounded-lg bg-surface-dark border border-border-dark">
+                                                <div class="flex items-center gap-2 sm:gap-2.5 min-w-0">
+                                                    <span
+                                                        class="material-symbols-outlined text-amber-300 text-lg shrink-0">flare</span>
+                                                    <span class="text-white text-xs font-display font-bold">Heatwave
+                                                        Coatings</span>
+                                                </div>
+                                                <span class="text-[10px] font-mono text-emerald-400 text-right shrink-0">Cloudflare Edge</span>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
 
-                                <span
-                                    class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#181411]/90 border border-blue-400/40 text-[11px] font-display font-bold text-blue-300 tracking-wide">
-                                    Full-Stack &amp; SaaS
-                                </span>
                                 <div
                                     class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-transparent">
                                 </div>
